@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namo Travels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">
+                <svg width="42" height="42" viewBox="0 0 42 42"><circle cx="21" cy="21" r="20" fill="#62c4a8"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="14" font-family="Arial" dy=".3em">NT</text></svg>
+                <span>
+                    NAMO<br>
+                    TRAVELS
+                </span>
+            </div>
+            <nav class="menu">
+                <a href="#" class="nav-icon active" data-name="Flights"><span class="material-icons">flight</span>Flights</a>
+                <a href="#" class="nav-icon" data-name="Hotels"><span class="material-icons">hotel</span>Hotels</a>
+                <a href="#" class="nav-icon" data-name="Flight-Hotel">Flight-Hotel</a>
+                <a href="#" class="nav-icon" data-name="Trains">Trains</a>
+                <a href="#" class="nav-icon" data-name="Cabs">Cabs</a>
+                <div class="customer-service">
+                    <a href="#" class="nav-icon" id="customer-service-link">Customer Service &#9662;</a>
+                    <div class="contact-dropdown" id="contact-dropdown">
+                        <div><b>Contact:</b></div>
+                        <div>Email: support@namotravels.com</div>
+                        <div>Phone: +91-12345-67890</div>
+                        <div>WhatsApp: +91-98765-43210</div>
+                        <div>Address: 123, Main Road, New Delhi, India</div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div style="height: 60px;"></div>
+    <main>
+        <section class="search-section">
+            <div class="tab-container">
+                <button class="tab active">One Way</button>
+                <button class="tab">Round Trip</button>
+                <button class="tab">Multi-city</button>
+            </div>
+            <form class="search-form">
+                <div class="input-group" style="display: flex; align-items: flex-end; gap: 38px; flex-wrap: nowrap;">
+                    <div class="input-box">
+                        <label for="from">FROM</label>
+                        <input type="text" id="from" value="Delhi">
+                        <div class="airport-code">[DEL] Indira Gandhi International Airport</div>
+                    </div>
+                    <div class="arrow">
+                        <span>&#8594;</span>
+                    </div>
+                    <div class="input-box">
+                        <label for="to">TO</label>
+                        <input type="text" id="to" value="Mumbai">
+                        <div class="airport-code">[BOM] Chhatrapati Shivaji International</div>
+                    </div>
+                    <div class="input-box">
+                        <label for="date">DEPARTURE DATE</label>
+                        <input type="date" id="date" value="2025-07-31">
+                    </div>
+                    <div class="input-box">
+                        <label for="travellers">Travellers</label>
+                        <input type="number" id="travellers" value="1" min="1" max="10" step="1">
+                    </div>
+                    <button type="submit" class="search-btn">SEARCH</button>
+                </div>
+                <div class="special-fares">
+                    <label><input type="checkbox"> Students</label>
+                    <label><input type="checkbox"> Senior Citizens</label>
+                    <label><input type="checkbox"> Armed Forces</label>
+                </div>
+            </form>
+        </section>
+        <!-- Offer Blocks -->
+        <section class="offers-main">
+            <div class="offer-block" id="flight-offers">
+                <h3>Flight Offers</h3>
+                <ul>
+                    <li>Up to 30% off on domestic flights</li>
+                    <li>Special fares for morning flights</li>
+                </ul>
+            </div>
+            <div class="offer-block" id="hotel-offers">
+                <h3>Hotel Offers</h3>
+                <ul>
+                    <li>Flat 25% off on select hotels</li>
+                    <li>Book 2 nights, get 1 night free</li>
+                </ul>
+            </div>
+            <div class="offer-block" id="cab-offers">
+                <h3>Cab Offers</h3>
+                <ul>
+                    <li>10% off for new users</li>
+                    <li>Night booking, extra 15% discount</li>
+                </ul>
+            </div>
+        </section>
+        <!-- Old "Exclusive Offers" for design match -->
+        <section class="offers-section">
+    <div class="smoke-bg"></div>
+    <h2>Exclusive Offers</h2>
+    <div class="offers-tabs">
+        <span class="offers-tab active">Best Offers</span>
+        <span class="offers-tab">Flight Offers</span>
+        <span class="offers-tab">Hotel Offers</span>
+        <span class="offers-tab">Cabs Offers</span>
+    </div>
+    <div class="offers-cards"></div>
+</section>
+
+    </main>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="script.js"></script>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg width="38" height="38" viewBox="0 0 42 42"><circle cx="21" cy="21" r="20" fill="#62c4a8"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="13" font-family="Arial" dy=".3em">NT</text></svg>
+                <span>NAMO TRAVELS</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#">Flights</a>
+                <a href="#">Hotels</a>
+                <a href="#">Cabs</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <div><b>Contact Us:</b></div>
+                <div>Email: support@namotravels.com</div>
+                <div>Phone: +91-12345-67890</div>
+                <div>WhatsApp: +91-98765-43210</div>
+                <div>123, Main Road, New Delhi, India</div>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 Namo Travels. All rights reserved.</div>
+    </footer>
+</body>
+</html>
